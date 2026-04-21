@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /.agent/
+
+Sitemap: https://xenamviet.vn/sitemap.xml

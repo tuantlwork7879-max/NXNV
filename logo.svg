@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 60">
+  <path d="M10 45 C15 42 20 25 45 20 C65 16 85 20 95 30 L85 35 C75 28 55 25 40 30 C20 36 15 48 10 50 Z" fill="#FF6B00"/>
+  <path d="M12 48 L80 48 M15 42 L75 42 M18 36 L70 36" stroke="#FF6B00" stroke-width="2" stroke-linecap="round"/>
+  <text x="100" y="38" font-family="Arial, sans-serif" font-weight="900" font-size="28" fill="#fafaf5">XENAMVIỆT</text>
+  <text x="100" y="52" font-family="Arial, sans-serif" font-weight="500" font-size="12" fill="#aaa" letter-spacing="1">BÌNH DƯƠNG - VŨNG TÀU</text>
+</svg>
